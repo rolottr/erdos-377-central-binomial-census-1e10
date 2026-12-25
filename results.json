@@ -1,0 +1,9 @@
+{
+ "N": 10000000000,
+ "candidates_sha256": "3a5cc523b80f2b27b7f9ba5e35b53e17814cfa6d14c4b7d8cbc738227728dc7d",
+ "exact_points_sha256": "040915ee7ea4f65fe92f7b788f251bae60f8631690a28e29be5725d022b92ffa",
+ "max_fixed_score": 1361026785070822887,
+ "max_n": 1293081501,
+ "summary_a_sha256": "900ba48554cb29dcf6c6d347fb8b0e639faed3cbcc8129ebeedd6c15db63879f",
+ "summary_b_sha256": "82c928eb570d63ee3fa2437b5cef8a5312be48d9948a716ee130e087415db569"
+}

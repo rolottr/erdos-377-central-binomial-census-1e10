@@ -1,0 +1,15 @@
+impl	B
+N	10000000000
+max_n	1293081501
+max_fixed_score	1361026785070822887
+max_hi_n	1293081501
+max_hi_score	1361026785110303360
+max_active_primes	277052008	(at n=9999999989)
+final_cur_at_N	553343160690702082
+final_cnt_at_N	277052004
+xor_hash	ab9d9efbad7d9742
+cnt_ge_100	1428
+cnt_ge_105	180
+cnt_ge_110	37
+cnt_ge_115	12
+cnt_ge_117	2
