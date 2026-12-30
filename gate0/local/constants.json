@@ -1,0 +1,10 @@
+{
+  "constants": {
+    "coeff": "4",
+    "maxH": "64",
+    "maxX": "64",
+    "rho": "2/3"
+  },
+  "script": "verify.py",
+  "script_sha256": "5397a48758cfe96a3f485458cce5114f74e0ede78ebfaf7f2bd5904a8a58c523"
+}
